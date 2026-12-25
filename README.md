@@ -1,5 +1,7 @@
 # Customer Review Sentiment Analysis using NLP
 
+![Dashboard](dashboard.png)
+
 ## Project Overview
 This project aims to analyze customer reviews and classify their sentiment into three categories:
 - Positive
@@ -8,7 +10,7 @@ This project aims to analyze customer reviews and classify their sentiment into 
 
 The goal is to understand customer opinions and extract useful insights from text data using Natural Language Processing (NLP) and Machine Learning.
 
-**Project Status:** In Progress
+**Project Status:** Completed
 
 ## Objectives
 - Analyze customer reviews.
